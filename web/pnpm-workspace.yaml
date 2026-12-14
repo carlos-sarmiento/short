@@ -1,0 +1,6 @@
+# Build scripts pnpm may run. esbuild needs its binary for Vite; the Astryx
+# postinstall hooks are not needed to build or test this app.
+allowBuilds:
+  esbuild: true
+  '@astryxdesign/core': false
+  '@astryxdesign/cli': false
